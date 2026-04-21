@@ -1,4 +1,4 @@
-public class TicTacToeApp{
+public class TicTacToeApp {
 
     public static void main(String[] args) {
         
